@@ -1,0 +1,83 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.bmi-card {
+  width: 380px;
+  max-width: 100%;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.bmi-card h1 {
+  color: #3498db;
+}
+
+.bmi-card p {
+  color: #555;
+}
+
+.bmi-card form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.bmi-card label {
+  margin: 12px 0 5px;
+  font-weight: bold;
+}
+
+.bmi-card input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.bmi-card button {
+  margin-top: 20px;
+  padding: 12px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.bmi-card button:hover {
+  background: #217dbb;
+}
+
+.result {
+  margin-top: 20px;
+  padding: 15px;
+  background: #eafaf1;
+  border-radius: 10px;
+}
+
+.result h2 {
+  color: #2c3e50;
+}
+
+.result h3 {
+  color: #27ae60;
+}
+
+.error {
+  color: red !important;
+}
+
+@media (max-width: 480px) {
+  .bmi-card {
+    padding: 20px;
+  }
+}
